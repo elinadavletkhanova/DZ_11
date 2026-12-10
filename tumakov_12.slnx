@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/.github/">
+    <File Path=".github/workflows/dotnet-ci.yml" />
+  </Folder>
+  <Project Path="tumakov_12/tumakov_12.csproj" Id="31849ec2-f232-4d5c-bfd1-723d52897664" />
+  <Project Path="tumakov_13/tumakov_13.csproj" Id="44661b8f-2c61-4cfd-9ddb-67714d5a88d9" />
+  <Project Path="unittests/unittests.csproj" Id="ce84bddc-10e3-4ccb-a683-030c7bdb583f" />
+</Solution>
